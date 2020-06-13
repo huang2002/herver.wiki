@@ -1,3 +1,8 @@
-# Documentation for `herver`
+# API Reference
 
-(TBC)
+- [App](App)
+- [createStaticHandler](createStaticHandler)
+- [mimeTypes](mimeTypes)
+- [QueryContext](QueryContext)
+- [Router](Router)
+- [Utils](Utils)
