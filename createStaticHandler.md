@@ -5,10 +5,10 @@
  * The type of static handler options
  */type StaticHandlerOptions = Partial<{
     /**
-     * Default page path
-     * @default 'index.html'
+     * Default page pathes
+     * @defaults ['index.html']
      */
-    defaultPage: string | null;
+    defaultPages: string[] | null;
     /**
      * Accepted HTTP methods
      * @defaults ['GET', 'HEAD']
@@ -27,10 +27,10 @@
  */const createStaticHandler: {
     (root?: string, options?: Partial<{
         /**
-         * Default page path
-         * @default 'index.html'
+         * Default page pathes
+         * @defaults ['index.html']
          */
-        defaultPage: string | null;
+        defaultPages: string[] | null;
         /**
          * Accepted HTTP methods
          * @defaults ['GET', 'HEAD']
@@ -49,10 +49,10 @@
      */
     defaults: Required<Partial<{
         /**
-         * Default page path
-         * @default 'index.html'
+         * Default page pathes
+         * @defaults ['index.html']
          */
-        defaultPage: string | null;
+        defaultPages: string[] | null;
         /**
          * Accepted HTTP methods
          * @defaults ['GET', 'HEAD']
